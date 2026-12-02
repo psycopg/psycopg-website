@@ -6,6 +6,7 @@ LEKTOR=$(ENVDIR)/bin/lektor
 export PYTHONWARNINGS=ignore::PendingDeprecationWarning
 DOC_BRANCH=master
 DOC3_BRANCH=master
+SERVE_HOST=127.0.0.1
 
 TRACKING_ID = $(shell jq --raw-output '.tracking_id' databags/analytics.json)
 
@@ -15,7 +16,7 @@ build: docs docs3
 	echo 'y' | $(LEKTOR) build -O build
 
 serve:
-	$(LEKTOR) serve
+	$(LEKTOR) serve --host $(SERVE_HOST)
 
 setup:
 	test -x $(PYTHON) || python3 -m venv "$(ENVDIR)"
