@@ -1157,9 +1157,11 @@ p code {
   }
 
   .hero__title {
+    /* Redefine the logo geometry (rather than only the background) so the
+       December Santa hat, which is positioned from these, follows the logo. */
+    --logo-size: 1em;
+    --logo-top: 0px;
     font-size: clamp(3rem, 14vw, 8rem);
-    background-size: 1em 1em;
-    background-position: 0 0;
     padding-left: calc(1em + 15px);
   }
 
