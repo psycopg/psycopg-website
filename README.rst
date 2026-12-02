@@ -19,6 +19,17 @@ served as https://www.psycopg.org/.
 .. __: https://github.com/psycopg/psycopg.github.io
 
 
+Listening on all ports
+----------------------
+
+This allows to reach the development server from another computer or a phone
+connected in the same local network.
+
+Like the above but run ``make SERVE_HOST=0.0.0.0 serve``. Check the message of
+the running server to find the address to reach from the remote host.
+
+
+
 Deploying on a Cloudflare page for testing
 ------------------------------------------
 
