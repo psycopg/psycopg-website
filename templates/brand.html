@@ -1,0 +1,61 @@
+{% extends "layout.html" %}
+
+{% block body %}
+<div class="sponsors-page">
+  <h1 class="sponsors-page__heading">brand</h1>
+
+  <div class="sponsors-page__intro">
+    {{ this.body }}
+  </div>
+
+  <h2 class="brand-page__title">The logo</h2>
+  <div class="brand-logos">
+    <figure class="brand-logos__tile brand-logos__tile--light">
+      <img src="/img/logo/psycopg-2026-logo.svg" alt="The Psycopg logo on a light background" />
+    </figure>
+    <figure class="brand-logos__tile brand-logos__tile--dark">
+      <img src="/img/logo/psycopg-2026-logo.svg" alt="The Psycopg logo on a dark background" />
+    </figure>
+  </div>
+  <p class="brand-page__downloads">
+    <a class="btn--pro" href="/img/logo/psycopg-2026-logo.svg" download>Download SVG</a>
+    <a class="btn--pro" href="/img/logo/psycopg-2026-logo.png" download>Download PNG</a>
+  </p>
+
+  <div class="brand-rules">
+    <section>
+      <h2 class="brand-page__title">Using the logo</h2>
+      <ul>
+        <li>Use the official files from this page: don't redraw, recolour or alter the logo.</li>
+        <li>Keep some clear space around it.</li>
+        <li>Don't place it on a background that makes it hard to see.</li>
+        <li>Don't combine it with another logo, or make it part of your own branding.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="brand-page__title">Writing the name</h2>
+      <ul>
+        <li>"Psycopg", capitalised, in prose; lowercase "psycopg" is fine in code, package names and technical contexts.</li>
+        <li>Use it as a noun, not as a verb: "uses Psycopg".</li>
+        <li>Don't make it plural: "two Psycopg installations".</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 class="brand-page__title">Ask us first</h2>
+      <ul>
+        <li>Merchandise with the name or the logo, such as t-shirts, stickers and mugs, sold or given away. For community giveaways the permission is freely granted on request.</li>
+        <li>A modified logo, or the logo used as anything other than a reference to Psycopg.</li>
+        <li>Products, packages, services or domains whose name contains "Psycopg".</li>
+      </ul>
+    </section>
+  </div>
+
+  <p class="sponsors-page__intro brand-page__note">
+    These are the main points of our Trademark Policy. To ask for a permission, or if you are not sure
+    about a use, write to <a href="mailto:trademark@psycopg.org">trademark@psycopg.org</a>.
+  </p>
+</div>
+{% endblock %}
+{# vim: set filetype=htmldjango: #}

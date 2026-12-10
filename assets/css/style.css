@@ -2086,3 +2086,54 @@ main.page .sponsors-page__heading {
   border-color: var(--yellow);
   text-decoration: none;
 }
+
+/* ── Brand page (on the sponsors page's heading and intro styles) ── */
+main.page .brand-page__title {
+  margin: 2.5rem 0 1rem;
+  font-size: 1.25rem;
+}
+
+.brand-logos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 1.25rem;
+}
+
+.brand-logos__tile {
+  display: flex;
+  justify-content: center;
+  padding: 2.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.brand-logos__tile--light {
+  background: #ffffff;
+}
+
+.brand-logos__tile img {
+  height: 160px;
+}
+
+.brand-page__downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.brand-rules {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 0 2.5rem;
+}
+
+.brand-rules li {
+  margin-bottom: 0.6rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.brand-page__note {
+  margin: 2rem 0 clamp(3rem, 6vw, 5rem);
+}
