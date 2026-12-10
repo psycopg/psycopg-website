@@ -8,8 +8,11 @@ sidebar: no
 ---
 body:
 
-The Psycopg name and logo are trade marks of Codice Lieve Ltd. You are welcome
-to use them to refer to Psycopg: in articles, talks, documentation, or to say
-that your project works with it.
+Psycopg is a registered trade mark of `Codice Lieve Ltd`__, and the Psycopg
+logo is a trade mark of Codice Lieve Ltd. You are welcome to use them to refer to
+Psycopg: in articles, talks, documentation, or to say that your project works
+with it.
+
+.. __: https://codice.lieve.info/
 
 This page has the official logo files and a summary of how to use them.
