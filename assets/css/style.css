@@ -1102,7 +1102,8 @@ p code {
 }
 
 .site-footer__copy a {
-  color: var(--text-muted);
+  /* Brighter than the text around: the underline only shows on hover. */
+  color: var(--text);
   text-decoration: none;
   position: relative;
   padding-bottom: 2px;
