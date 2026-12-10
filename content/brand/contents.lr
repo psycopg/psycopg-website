@@ -1,0 +1,15 @@
+_model: page
+---
+_template: brand.html
+---
+title: Brand
+---
+sidebar: no
+---
+body:
+
+The Psycopg name and logo are trade marks of Codice Lieve Ltd. You are welcome
+to use them to refer to Psycopg: in articles, talks, documentation, or to say
+that your project works with it.
+
+This page has the official logo files and a summary of how to use them.
