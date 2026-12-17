@@ -42,6 +42,14 @@
   style: square
   tier: gold
 
+- key: neon
+  name: Neon
+  url: https://neon.com/
+  github: https://github.com/neondatabase
+  avatar: https://neon.com/brand/neon-logo-light-color.svg
+  style: square
+  tier: gold
+
 # ── Silver ───────────────────────────────────────────────────────────
 - key: postgrespro
   name: Postgres Pro
